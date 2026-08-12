@@ -17,7 +17,12 @@ def start_game():
         else:
             attempts -= 1
             print("[ERROR] Access denied. Firewall footprint detected.")
-            
+
+            if int(User_guess) > int(secret_code):
+                print(f"\n Signal Too Strong, try a lower frequency value")
+            else: 
+                print(f"\n Signal Too Weak, try a higher frequency value")
+    
     print(f"\n[GAME OVER] System locked down. The correct key was {secret_code}.")
 
 start_game()
